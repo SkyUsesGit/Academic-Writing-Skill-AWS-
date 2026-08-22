@@ -1,0 +1,41 @@
+\documentclass[12pt]{article}
+
+% Geometry package with margin measurements in inches
+\usepackage[a4paper, left=1.5in, right=1in, top=1in, bottom=1.5in]{geometry}
+
+\title{Experiment No. 2 -- Part A \\ \large Using the Geometry Package (Margins)}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section*{Margin Settings}
+In this document, the \texttt{geometry} package has been used to set
+custom page margins. The margins specified are:
+
+\begin{itemize}
+    \item Left margin: 1.5 inches
+    \item Right margin: 1.0 inch
+    \item Top margin: 1.0 inch
+    \item Bottom margin: 1.5 inches
+\end{itemize}
+
+The paragraph below is added simply to make the page margins visible.
+Notice how the text starts further away from the left edge of the
+page compared to the right edge, since the left margin (1.5in) is
+larger than the right margin (1in). Similarly, there is more empty
+space below the last line of text than above the title, since the
+bottom margin (1.5in) is larger than the top margin (1in).
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. This is
+sample filler text added purely to demonstrate how the visible text
+area of the page is affected by the margin settings defined using the
+geometry package. By changing the values of left, right, top, and
+bottom in the \texttt{\textbackslash usepackage[...]\{geometry\}}
+command, the printable area of the page can be controlled precisely,
+which is very useful while preparing reports, assignments, and
+formal documents that must follow specific formatting guidelines.
+
+\end{document}
