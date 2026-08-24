@@ -1,0 +1,74 @@
+\documentclass[12pt]{article}
+\usepackage[a4paper, textwidth=6in, textheight=9in]{geometry}
+\usepackage{helvet} % for sans-serif font family
+
+\title{Experiment No. 2 -- Part B \\ \large Using the Geometry Package (Text Width \& Height)}
+\author{Akash Maurya}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section*{Text Area Settings}
+
+In this document, the \textbf{geometry} package has been used to directly
+define the size of the printable text block on the page, instead of
+specifying individual margins. The values used are:
+
+\begin{itemize}
+    \item Text width: 6 inches
+    \item Text height: 9 inches
+\end{itemize}
+
+Defining \texttt{textwidth} and \texttt{textheight} fixes the exact width
+and height of the block of text on the page, and \LaTeX{} automatically
+calculates the margins on all four sides so that this text block is
+centered (or positioned) accordingly on the A4 page.
+
+Hello Everyone, My name is \textit{Akash Maurya} and this paragraph is
+added to fill space and clearly show the boundary of the 6 inch wide,
+9 inch tall text area defined for this page. Unlike the previous method
+where left, right, top and bottom margins were set individually.
+
+\section*{Examples of Text Formatting}
+
+\subsection*{Font Size Commands}
+
+\begin{itemize}
+    \item {\tiny This text is in tiny size.}
+    \item {\scriptsize This text is in scriptsize.}
+    \item {\footnotesize This text is in footnotesize.}
+    \item {\small This text is in small size.}
+    \item {\normalsize This text is in normalsize (default).}
+    \item {\large This text is in large size.}
+    \item {\Large This text is in Large size.}
+    \item {\LARGE This text is in LARGE size.}
+    \item {\huge This text is in huge size.}
+    \item {\Huge This text is in Huge size.}
+\end{itemize}
+
+\subsection*{Font Family: Serif vs Sans-serif}
+
+\begin{itemize}
+    \item {\rmfamily This text is in the default serif (roman) font family.}
+    \item {\sffamily This text is in the sans-serif font family.}
+    \item {\ttfamily This text is in the monospace (typewriter) font family.}
+\end{itemize}
+
+\subsection*{Text Effects}
+
+\begin{itemize}
+    \item \textbf{This text is bold.}
+    \item \textit{This text is italic.}
+    \item \underline{This text is underlined.}
+    \item \textbf{\textit{This text is both bold and italic.}}
+    \item {\sffamily \bfseries This text is sans-serif and bold together.}
+\end{itemize}
+
+\section{Conclusion}
+
+Thus we have successfully created a simple document using \LaTeX{} for
+basic typography: Fonts, Spacing and Layouts.
+
+\end{document}
