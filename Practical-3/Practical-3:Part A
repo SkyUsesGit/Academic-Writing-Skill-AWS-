@@ -1,0 +1,32 @@
+
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\title{Experiment no.3 - Part A: Figure Insertion  }
+\author{AKASH MAURYA}
+
+\begin{document}
+
+\maketitle
+
+\section{ Neural Networks and their working}
+An artificial neural network is a computer model inspired by the human brain. It uses layers of connected nodes to find patterns, learn from data, and solve complex tasks.
+
+
+\subsection{Core Parts}
+\subsubsection{Input Layer: Takes in raw data.}
+\subsubsection{Hidden Layers: Process data using math weights.}
+\subsubsection{Output Layer: Gives the final result or prediction.}
+
+
+\subsection{How It Learns}
+\subsubsection{Forward Pass: Data moves forward to make a guess.}
+\subsubsection{Loss Function: Measures how wrong the guess is.}
+\subsubsection{Backpropagation: Adjusts internal weights to reduce errors.}
+
+\begin{figure}[h]
+    \centering  
+    \includegraphics[width=10cm]{neural network.jpg}
+    \caption{Neural Network}
+    \label{Fig:Neural Network Working}
+\end{figure}
+\end{document}
