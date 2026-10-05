@@ -1,0 +1,104 @@
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage[varvw]{newtxmath}
+\usepackage{graphicx}
+\begin{document}
+\title{Machine Learning: Paradigms, Architectures and Emerging Directions}
+\author{Akash Kumar maurya\inst{1}\and
+Aayush Srivastava\inst{1}\and
+Priyanshu Pandey\inst{1}}
+\authorrunning{Akash Kumar Maurya et al.}
+\institute{Symbiosis Institute of Technology, Nagpur MH, 440035, India \\
+\email{akashkumar.maurya.batch2026@sitnagpur.siu.edu.in}}
+\maketitle
+\begin{abstract}
+Machine learning has moved from a niche research area to the core engine of modern computing. It now drives applications in
+healthcare, finance, transportation, and consumer technology. By allowing systems to learn patterns directly from data instead of
+following hand-written rules, machine learning overcomes the historical limits of rule-based software in scalability, adaptability, and
+accuracy. This report examines the main learning paradigms, the architectures that power them, and the practical forces, such as data
+availability, computing cost, and trust, that will shape the field in the coming years.
+\keywords{Machine learning \and Supervised learning \and Deep neural networks \and Reinforcement learning \and Federated learning.}
+\end{abstract}
+\section{Foundations of Learning}
+The central difference between classical programming and machine learning lies in where the logic comes from. In classical
+programming, a developer writes explicit rules that turn inputs into outputs. In machine learning, the developer supplies examples
+and a learning algorithm, and the system infers the rules itself by minimizing an error function over the training data. The resulting
+model is judged not by how well it fits the data it has seen, but by how well it generalizes to data it has never encountered.
+
+Modern systems therefore depend on three ingredients: a representative dataset, a model family expressive enough to capture the
+underlying structure, and an optimization procedure, most commonly gradient descent, that tunes the model's parameters
+\cite{goodfellow2016}. When any one of these is weak, performance suffers, regardless of how strong the other two are.
+\subsection{Supervised Learning}
+Supervised learning trains a model on labelled examples, where each input is paired with a known correct output. It is the most
+widely deployed paradigm and covers classification tasks such as spam detection and medical image diagnosis, as well as regression
+tasks such as demand forecasting. Methods range from linear models and decision trees to gradient-boosted ensembles
+\cite{chen2016} and deep neural networks. Its main limitation is the cost of obtaining high-quality labels at scale.
+\subsection{Unsupervised and Self-Supervised Learning}
+Unsupervised learning looks for structure in unlabelled data through clustering, dimensionality reduction, and density estimation.
+Self-supervised learning extends this idea by building its own training signal from the data, for example by predicting a masked word
+in a sentence. This approach has proved especially effective for pre-training large models on vast, unlabelled corpora before they are
+adapted to specific tasks.
+\subsection{Reinforcement Learning}
+In reinforcement learning, an agent learns by interacting with an environment and receiving rewards or penalties for its actions
+\cite{sutton2018}. The goal is to discover a policy that maximizes cumulative reward over time. This makes the paradigm well suited
+to sequential decision problems such as robotics, game playing, and resource scheduling, although it often demands large numbers of
+interactions and careful reward design.
+\subsection{Deep Learning and Transformers}
+Deep learning stacks many layers of simple computational units so that a model can learn increasingly abstract representations
+\cite{lecun2015}. Convolutional networks transformed computer vision, while the Transformer architecture, built around the attention
+mechanism, replaced recurrence in sequence modelling and now underpins state-of-the-art language and multimodal systems
+\cite{vaswani2017}. These models are powerful but require substantial data and computing resources.
+\subsection{Alternative Directions}
+Several emerging approaches target constraints that conventional pipelines struggle with. Federated learning trains a shared model
+across many devices without moving raw data to a central server, which helps protect privacy. In contrast, TinyML compresses
+models so that they run on low-power embedded hardware, enabling intelligence at the edge of the network.
+\paragraph{}
+Table~\ref{tab1} gives a comparative summary of the main learning paradigms in terms of their data requirements and typical
+applications.
+\begin{table}
+\caption{Comparison of Learning Paradigms}\label{tab1}
+\begin{tabular}{|l|l|l|}
+\hline
+Learning Paradigm & Data Requirement & Typical Applications\\
+\hline
+Supervised & Large labelled datasets & Classification, forecasting\\
+Unsupervised & Unlabelled data & Clustering, anomaly detection\\
+Self-Supervised & Very large unlabelled corpora & Language and vision pre-training\\
+Reinforcement & Interactive environment & Robotics, game playing, control\\
+Federated & Distributed local data & Privacy-sensitive mobile and health data\\
+\hline
+\end{tabular}
+\end{table}
+The progress of machine learning represents a fundamental shift in how software is built and how decisions are automated across
+society.
+
+\begin{credits}
+\subsubsection{\ackname} The authors thank the faculty of Symbiosis Institute of Technology, Nagpur, for their guidance and support
+during the preparation of this report.
+\subsubsection{\discintname}
+The authors have no competing interests to declare that are relevant to the content of this article. Lasting success for machine
+learning will depend on reliable data pipelines, transparent and interpretable models, and responsible governance of how these systems
+are deployed. As adoption grows towards the end of the decade, no single paradigm will dominate every use case. Instead, application
+requirements, such as accuracy for medical diagnosis, latency for edge devices, or privacy for personal data, will determine the
+appropriate approach. These are the critical enablers of trustworthy, scalable, and widely beneficial intelligent systems.
+\end{credits}
+\begin{thebibliography}{8}
+\bibitem{goodfellow2016}
+Goodfellow, I., Bengio, Y., Courville, A.: Deep Learning. MIT Press, Cambridge (2016)
+\bibitem{lecun2015}
+LeCun, Y., Bengio, Y., Hinton, G.: Deep learning. Nature \textbf{521}(7553), 436--444 (2015)
+\bibitem{vaswani2017}
+Vaswani, A., et al.: Attention is all you need. In: Advances in Neural Information Processing Systems 30 (NeurIPS 2017), pp.
+5998--6008 (2017)
+\bibitem{sutton2018}
+Sutton, R.S., Barto, A.G.: Reinforcement Learning: An Introduction, 2nd edn. MIT Press, Cambridge (2018)
+\bibitem{chen2016}
+Chen, T., Guestrin, C.: XGBoost: A scalable tree boosting system. In: Proceedings of the 22nd ACM SIGKDD International Conference on
+Knowledge Discovery and Data Mining, pp. 785--794. ACM (2016)
+\end{thebibliography}
+
+\section{Conclusion}
+Learned to write a small sample research paper using Springer template in
+LATEX\\
+\end{document}
