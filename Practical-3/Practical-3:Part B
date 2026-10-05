@@ -1,0 +1,29 @@
+\documentclass{article}
+\usepackage{graphicx} 
+\title{Experiment no.3 - Part B: Image Insertion}
+\author{AKASH MAURYA}
+\begin{document}
+\maketitle
+\section{Cloud Computing and its Service Models}
+Cloud computing delivers computing resources such as servers, storage, and software 
+over the internet, allowing users to access services on demand without owning 
+physical infrastructure.
+\subsection{Service Models}
+\subsubsection{IaaS: Provides virtualized computing infrastructure like servers and storage.}
+\subsubsection{PaaS: Provides a platform for developers to build and deploy applications.}
+\subsubsection{SaaS: Provides ready-to-use software applications over the internet.}
+\subsection{Deployment Types}
+\subsubsection{Public Cloud: Shared resources offered by third-party providers.}
+\subsubsection{Private Cloud: Dedicated resources used by a single organization.}
+\subsubsection{Hybrid Cloud: Combination of public and private cloud resources.}
+\begin{figure}[h]
+ \centering
+ \includegraphics[width=10cm]{cloud computing.jpg}
+ \caption{Cloud Computing Service Models}
+ \label{Fig:Cloud Computing}
+\end{figure}
+
+
+\section{Conclusion} Thus we have successfully created a LaTeX document which depicts 
+image insertion in it.
+\end{document}
