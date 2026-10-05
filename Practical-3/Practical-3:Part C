@@ -1,0 +1,38 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\title{Experiment no.3 - Part C: Table Insertion}
+\author{AKASH MAURYA}
+\begin{document}
+\maketitle
+\section{SQL vs NoSQL Databases}
+Databases are broadly classified into SQL and NoSQL types based on how they store, 
+structure, and scale data.
+\subsection{SQL Databases}
+\subsubsection{Structured Data: Data stored in fixed rows and columns.}
+\subsubsection{Relational: Uses tables linked together by keys.}
+\subsubsection{Examples: MySQL, PostgreSQL, Oracle.}
+\subsection{NoSQL Databases}
+\subsubsection{Unstructured Data: Flexible schema for varied data types.}
+\subsubsection{Non-Relational: Uses documents, key-value pairs, or graphs.}
+\subsubsection{Examples: MongoDB, Cassandra, Redis.}
+\begin{table}[h]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Feature} & \textbf{SQL} & \textbf{NoSQL} \\
+\hline
+Schema & Fixed & Dynamic \\
+\hline
+Scalability & Vertical & Horizontal \\
+\hline
+Query Language & SQL & Varies (JSON, etc.) \\
+\hline
+Examples & MySQL, Oracle & MongoDB, Redis \\
+\hline
+\end{tabular}
+\caption{Comparison of SQL and NoSQL Databases}
+\label{Table:SQL vs NoSQL}
+\end{table}
+\section{Conclusion} Thus we have successfully created a LaTeX document which depicts 
+table insertion in it.
+\end{document}
